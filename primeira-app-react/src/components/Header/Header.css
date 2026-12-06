@@ -1,0 +1,20 @@
+.header {
+  padding: 56px 20px 40px;
+  text-align: center;
+  border-bottom: 1px solid var(--borda);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 7vw, 3.6rem);
+  letter-spacing: 0.02em;
+  background: linear-gradient(90deg, var(--magenta), var(--ouro), var(--ciano));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.header p {
+  margin: 10px 0 0;
+  color: var(--texto-suave);
+}
